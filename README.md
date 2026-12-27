@@ -5,7 +5,7 @@
 I build AI-powered products end-to-end — from discovery and architecture through deployment — with a background spanning safety-critical software validation, full-stack web development, and applied AI/LLM engineering.
 
 - 🔭 Currently building **VIBHIRE**, an AI-powered recruiting platform (Python, React, OpenAI API, FastAPI, LangChain)
-- 🎓 Completing an **M.S. in Applied Artificial Intelligence** at the University of San Diego (Expected 2026)
+- 🎓 Completed **M.S. in Applied Artificial Intelligence** at the University of San Diego (Dec 2026)
 - 🛡️ Previously validated autonomous-vehicle software at **Zoox (Amazon)**, analyzing sensor/lidar telemetry in a safety-critical environment
 - 💬 Ask me about: Python, LLM integration (OpenAI API, LangChain, RAG), FastAPI/React full-stack apps, or AI application prototyping
 - 📫 Reach me: khanidrees7972@gmail.com | [LinkedIn](https://www.linkedin.com/in/idrees-khan-6666a7114)
